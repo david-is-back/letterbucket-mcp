@@ -194,6 +194,28 @@ Your AI assistant selects the right tool automatically based on your question.
 
 ---
 
+## Python Demo
+
+A ready-to-run Python script is included to search the knowledge base directly from your terminal.
+
+**Install dependencies:**
+
+```bash
+pip install -r requirements.txt
+```
+
+**Run:**
+
+```bash
+python main.py "how to set up a custom domain"
+python main.py "subscriber segments"
+python main.py "welcome email automation"
+```
+
+The script connects to the MCP server, initializes a session, and prints the documentation results for your query.
+
+---
+
 ## Contributing
 
 Contributions are welcome! If you want to add a config snippet for a new MCP client, improve the example prompts, or fix outdated information, open a pull request.
